@@ -1,0 +1,6 @@
+build
+mx.scratch
+!.settings
+.DS_Store
+.commandcode/
+*.log
